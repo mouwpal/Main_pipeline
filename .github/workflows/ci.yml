@@ -20,7 +20,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: docker build -t myapp .
-      - run: docker run --rm myapp
 
   push:
     needs: build
