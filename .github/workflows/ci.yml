@@ -22,7 +22,7 @@ jobs:
       - run: docker build -t myapp .
       - run: docker run --rm myapp
 
-        push:
+  push:
     needs: build
     runs-on: ubuntu-latest
     steps:
