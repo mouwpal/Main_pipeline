@@ -21,7 +21,7 @@ pipeline {
     stage('Deploy') {
       steps {
         sh 'docker rm -f myapp || true'
-        sh 'docker run -d --name myapp -p 5000:5000 $IMAGE'
+        sh 'docker run -d --name myapp -p 5000:8000 $IMAGE'
       }
     }
   }
